@@ -29,7 +29,7 @@ Topa puts both searches in one box. Type a word and you get matching file names,
 | **Names and contents together** | Results appear as you type, with the matching sentence and a preview |
 | **Plain-word filters** | `last year excel` shows last year's spreadsheets |
 | **A list view, too** | Name, location, date, type and size, one line per file |
-| **Search syntax when you want it** | `"exact phrase"`, `-exclude`, `*.dwg`, `ext:pdf,docx`, `path:hr` |
+| **Search syntax when you want it** | `"exact phrase"`, `-exclude`, `*.dwg`, `ext:pdf,docx`, `path:hr`, `contract OR quote`, `date:2025`, `size:>10MB` |
 | **Work from the results** | Open, preview, copy, drag into an email, rename, move to the Recycle Bin |
 | **Keeps up by itself** | Edited, moved and deleted files are picked up while Topa is running |
 
@@ -48,7 +48,7 @@ Topa puts both searches in one box. Type a word and you get matching file names,
 
 | Name and contents | Name only |
 |---|---|
-| PDF, Word (`.docx`), Excel (`.xlsx`, `.xls`), PowerPoint (`.pptx`), Hangul (`.hwp`, `.hwpx`), text (`.txt`, `.csv`, `.md`) | Old Word files (`.doc`), scanned images, password-protected files |
+| PDF, Word (`.docx`, `.doc`), Excel (`.xlsx`, `.xls`), PowerPoint (`.pptx`), Hangul (`.hwp`, `.hwpx`), text (`.txt`, `.csv`, `.md`) | Scanned images, password-protected files |
 
 You can also turn on a setting that finds every file on your PC by name, not just documents.
 

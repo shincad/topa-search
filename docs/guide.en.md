@@ -19,10 +19,13 @@ Type any word you remember. You don't need to press Enter.
 | `warranty` | Names, folders and documents containing the word |
 | `last year excel` | Spreadsheets changed last year. `this year`, `this week`, `pdf`, `powerpoint` also work |
 | `"budget cut"` | Words that appear right next to each other |
-| `contract -draft` | Results without "draft" in the name |
+| `contract -draft` | Results without "draft" |
+| `contract OR quote` | Results with either word. Type `OR` in capitals |
 | `*.dwg` | Names with this pattern. `*` stands for any text |
 | `ext:pdf,docx` | Only these file extensions |
 | `path:hr` | Only locations containing "hr" |
+| `date:2025-03` | Files changed then. `date:2024..2025`, `date:>=2025-03` and `date:today` also work |
+| `size:>10MB` | Files of that size. `size:1mb..5mb` also works |
 
 When Topa reads a word as a filter, it says so above the results. If you meant the word itself, choose **Search exact words**.
 
