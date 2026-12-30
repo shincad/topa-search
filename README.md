@@ -29,7 +29,7 @@ Topa puts both searches in one box. Type a word and you get matching file names,
 | **Names and contents together** | Results appear as you type, with the matching sentence and a preview |
 | **Plain-word filters** | `last year excel` shows last year's spreadsheets |
 | **A list view, too** | Name, location, date, type and size, one line per file |
-| **Search syntax when you want it** | `"exact phrase"`, `-exclude`, `*.dwg`, `ext:pdf,docx`, `path:hr`, `contract OR quote`, `date:2025`, `size:>10MB` |
+| **Search syntax when you want it** | `"exact phrase"`, `-exclude`, `*.dwg`, `ext:pdf,docx`, `path:hr`, `contract OR quote`, `date:2025`, `size:>10MB`, `author:kim` |
 | **Work from the results** | Open, preview, copy, drag into an email, rename, move to the Recycle Bin |
 | **Keeps up by itself** | Edited, moved and deleted files are picked up while Topa is running |
 
@@ -48,9 +48,17 @@ Topa puts both searches in one box. Type a word and you get matching file names,
 
 | Name and contents | Name only |
 |---|---|
-| PDF, Word (`.docx`, `.doc`), Excel (`.xlsx`, `.xls`), PowerPoint (`.pptx`), Hangul (`.hwp`, `.hwpx`), text (`.txt`, `.csv`, `.md`) | Scanned images, password-protected files |
+| PDF, Word (`.docx`, `.doc`, `.rtf`), Excel (`.xlsx`, `.xls`), PowerPoint (`.pptx`), Hangul (`.hwp`, `.hwpx`), web pages (`.html`, `.mht`), text (`.txt`, `.csv`, `.md`) | Scanned images, password-protected files |
 
 You can also turn on a setting that finds every file on your PC by name, not just documents.
+
+## How is this different from Windows Search?
+
+Windows Search looks inside documents too. If it already works well for you, you may not need Topa. We compared the two on one Windows 11 PC (Korean) with about 30 made-up documents.
+
+- **Only Topa found:** text in `.hwp`, `.hwpx` and `.md` files, `12,500` when searching for `12500`, and letters in the middle of an English word. Windows Search may read HWP files too, depending on what's installed.
+- **Both found:** text in Word, Excel, PowerPoint, PDF, text and web page files, documents by author, `OR` and exclusions, and date and type filters.
+- **How results look:** Topa shows the matching sentence in each result, with a preview that jumps between matches.
 
 ## Your documents stay on your PC
 

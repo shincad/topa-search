@@ -24,6 +24,7 @@ Type any word you remember. You don't need to press Enter.
 | `*.dwg` | Names with this pattern. `*` stands for any text |
 | `ext:pdf,docx` | Only these file extensions |
 | `path:hr` | Only locations containing "hr" |
+| `author:kim` | Only documents whose author contains "kim". You can also click the author in the preview |
 | `date:2025-03` | Files changed then. `date:2024..2025`, `date:>=2025-03` and `date:today` also work |
 | `size:>10MB` | Files of that size. `size:1mb..5mb` also works |
 
