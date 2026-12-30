@@ -38,7 +38,7 @@ When Topa reads a word as a filter, it says so above the results. If you meant t
 
 ![List view](../media/list-en.png)
 
-**List** (Ctrl+2) shows one line per file. Use it when you know the name. Click a column heading to sort.
+**List** (Ctrl+2) shows one line per file. Use it when you know the name. Click a column heading to sort. Drag the line between headings to resize the columns, or double-click it to reset them.
 
 Narrow the results with the types on the left, or with **Date** and **Location** at the top. Identical copies are grouped, and **3 copies** shows where each one is.
 
@@ -53,6 +53,7 @@ Double-click to open. Right-click for more: open the folder, copy, rename, or mo
 | Ctrl+Enter | Show in Explorer |
 | Ctrl+C / Ctrl+Shift+C | Copy the file / copy its path |
 | F3 / Shift+F3 | Next / previous match in the preview |
+| Ctrl+F | Find inside the previewed document |
 | F2 / Delete | Rename / move to the Recycle Bin |
 | Alt+← / Alt+↑ | Go back / up one folder |
 | Esc | Clear the search |
